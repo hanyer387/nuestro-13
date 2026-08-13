@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Feliz Cumple Mes 💖 Día 13</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- LIBRERÍA GSAP: Para animaciones fluidas de cámara y elementos -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<!-- Import map: le dice al navegador dónde encontrar "three" y sus addons -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+
+  <!-- PANTALLA DE INTRODUCCIÓN -->
+  <div id="intro-screen">
+    <img src="https://i.postimg.cc/XJ4RnVfm/descarga-(1).jpg" alt="Nuestra foto de inicio">
+    <h1>Este es el primer mes de muchos</h1>
+    <button id="start-btn">Entrar a nuestro universo</button>
+  </div>
+
+  <!-- Aquí Three.js inyecta su <canvas> con toda la escena 3D -->
+  <div id="scene-container"></div>
+
+  <!-- Overlays de interfaz (Títulos y notas) -->
+  <header class="header">
+    <h1>Feliz Cumple Mes 💖</h1>
+    <p>13 de cada mes · Nuestra galaxia</p>
+  </header>
+
+  <p class="footer-note">arrastra para rotar · rueda del mouse para zoom · toca una estrellita ✨</p>
+
+  <!-- Tarjeta modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-card">
+      <span class="bow">🎀</span>
+      <h2 id="modalTitle">Título</h2>
+      <div class="photo-frame">
+        <img id="modalImg" src="[URL_DE_TU_FOTO_1]" alt="Nuestro recuerdo">
+      </div>
+      <p id="modalText">Texto</p>
+      <button class="close-btn" id="closeBtn"><span class="knot"></span>Volver 💗</button>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
